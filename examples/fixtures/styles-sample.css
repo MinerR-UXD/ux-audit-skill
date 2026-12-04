@@ -1,0 +1,23 @@
+/* Sample stylesheet fixture for verifying audit-scan.mjs */
+
+.checkout-card {
+  background: #fafafa;
+  border-color: #e5e7eb;
+  transition: transform 250ms ease-out;
+  z-index: 99999;
+}
+
+.checkout-btn:focus {
+  outline: none;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
